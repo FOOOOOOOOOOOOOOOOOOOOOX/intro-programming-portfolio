@@ -1,0 +1,22 @@
+1.Explanation in my own words
+
+A function is a reusable tool. It has parameters (input) and a return value (output). It avoids repeating code.
+
+2.C# Syntax
+
+	int Add(int a, int b)
+	{
+    	return a + b;
+	}
+
+3.Moment of Insight
+
+Functions package repeated code into a tool that can be called anytime.
+
+4.Common Mistakes
+
+Forgetting the return statement.
+
+5.Reference
+
+class

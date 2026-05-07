@@ -1,0 +1,23 @@
+1.Explanation in my own words
+
+A struct is a value type that groups related variables, used for students, coordinates, etc. It is lightweight and clean.
+
+2.C# Syntax
+
+	struct Student
+	{
+    	public int id;
+    	public string name;
+	}
+
+3.Moment of Insight
+
+struct neatly packs related information together.
+
+4.Common Mistakes
+
+Forgetting public; mismatching data types.
+
+5.Reference
+
+Class notes

@@ -1,0 +1,20 @@
+1.Explanation in my own words
+
+An array stores a group of the same type of data, like a box. Indexes start at 0. It is great for storing scores and lists.
+
+2.C# Syntax
+
+	int[] marks = new int[5];
+	marks[0] = 90;
+
+3.Moment of Insight
+
+Arrays keep grouped data tidy. I can calculate averages easily with loops.
+
+4.Common Mistakes
+
+Writing the wrong array length.
+
+5.Reference
+
+Class notes

@@ -1,0 +1,25 @@
+1.Explanation in my own words
+
+A nested loop has a loop inside another. The outer loop runs once, then the inner loop fully runs. It is used for patterns and tables.
+
+2.C# Syntax
+
+	for(int i=1; i<=3; i++){
+    	for(int j=1; j<=3; j++){
+        	Console.Write("*");
+    	}
+    	Console.WriteLine();
+	}
+
+3.Moment of Insight
+
+Outer loop controls rows; inner loop controls columns.
+
+4.Common Mistakes
+
+Using the same variable name for inner and outer loops.
+
+5.Reference
+
+Class notes
+

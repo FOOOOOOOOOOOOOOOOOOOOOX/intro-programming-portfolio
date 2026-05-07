@@ -1,0 +1,39 @@
+1.Explanation in my own words
+
+Use for when you know how many times to loop. Use while when you don’t know the exact times. Both repeat code.
+
+2.C# Syntax
+
+	for (int i = 1; i <= 5; i++)
+	{
+    	Console.WriteLine(i + "：ABC");
+	}
+
+	Console.WriteLine("---------------------------");
+
+	Console.WriteLine("Guess number 1-10");
+	int rightNum = 5;
+	int guessNum = 0;
+	while (guessNum != rightNum)
+	{
+    	Console.Write("enter number：");
+    	guessNum = Convert.ToInt32(Console.ReadLine());
+    	if (guessNum != rightNum)
+    	   {
+        	Console.WriteLine("wrong");
+    	   }
+	}
+	Console.WriteLine("right");
+
+3.Moment of Insight
+
+Use for for fixed counts; use while for unknown counts.
+
+4.Common Mistakes
+
+Changing the loop variable inside the for loop, causing wrong counts.
+
+5.Reference
+
+Class
+

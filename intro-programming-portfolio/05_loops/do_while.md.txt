@@ -1,0 +1,30 @@
+1.Explanation in my own words
+
+The do-while loop runs code once first, then checks the condition. It always runs at least once, even if the condition is false.
+
+2.C# Syntax
+
+	int rightNum = 5;
+	int guessNum = 0;
+	do
+	{
+    	Console.WriteLine("Enter your guess (1-10):");
+    	guessNum = Convert.ToInt32(Console.ReadLine());
+    	if (guessNum != rightNum)
+    	{
+        	Console.WriteLine("Wrong, try again!");
+    	}
+	} while(guessNum != rightNum);
+	Console.WriteLine("You got it!");
+
+3.Moment of Insight
+
+I used to get the condition backwards. The loop continues while the condition is true, not false.
+
+4.Common Mistakes
+
+Putting plain numbers or text in while( ) instead of a judgment.
+
+5.Reference
+
+Class content

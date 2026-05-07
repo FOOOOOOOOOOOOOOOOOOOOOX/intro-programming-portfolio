@@ -1,0 +1,26 @@
+1.Explanation in my own words
+
+The if statement judges by conditions and outputs results, like answering a multiple-choice question. It can check scores, temperature, and other conditions to decide what to output.
+
+2.C# Syntax
+
+	if(score >= 60)
+	{
+    	Console.WriteLine("pass");
+	}
+	else
+	{
+    	Console.WriteLine("fail");
+	}
+
+3.Moment of Insight
+
+else must follow if and cannot be used alone. The condition inside if( ) must be a logical judgment.
+
+4.Common Mistakes
+
+Adding a semicolon after if( ); missing braces; using else without if.
+
+5.Reference
+
+Class notes

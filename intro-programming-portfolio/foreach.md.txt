@@ -1,0 +1,22 @@
+1.Explanation in my own words
+
+foreach automatically goes through an array or collection without manual index. It is for reading only, not modifying.
+
+2.C# Syntax
+
+	foreach(int score in scores)
+	{
+    	Console.WriteLine(score);
+	}
+
+3.Moment of Insight
+
+foreach is shorter and safer than for because no index is needed.
+
+4.Common Mistakes
+
+Trying to modify values inside foreach.
+
+5.Reference
+
+Class notes

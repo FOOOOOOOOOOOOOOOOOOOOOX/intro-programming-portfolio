@@ -1,0 +1,35 @@
+1.Explanation in my own words
+
+Operators are symbols for calculation and judgment: + - * / % > < >= <= == != && || !.
+The first five (+, -, *, /, %) are for math. % means remainder.
+The middle six (>, <, >=, <=, ==, !=) are for comparison.
+The last three (&&, ||, !) are logical: && means “and”, || means “or”, ! means “not”.
+
+2.C# Syntax
+
+	int a = 10;
+	int b = 3;
+	int add = a + b;
+	int subtract = a - b;
+	int multiply = a * b;
+	int divide = a / b;
+	int remainder = a % b;
+	bool isBigger = a > b;
+	bool isSmaller = a < b;
+	bool isBiggerOrEqual = a >= 10;
+	bool isSmallerOrEqual = b <= 3;
+	bool isEqual = a == b;
+	bool isNotEqual = a != b;
+	bool andCondition = (a > 5) && (b < 5);
+	bool orCondition = (a < 5) || (b < 5);
+	bool notCondition = !(a > b);
+
+3.Moment of Insight
+
+Calculations follow order. mark = 60 is assignment, not judgment. Only == is for checking equality.
+Common Mistakes
+Confusing = and ==; mixing up && (and) and || (or).
+
+4.Reference
+
+Class notes

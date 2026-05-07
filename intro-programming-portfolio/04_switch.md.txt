@@ -1,0 +1,25 @@
+1.Explanation in my own words
+
+switch matches a variable’s value and outputs content. Each case needs a break. default handles values not listed in cases.
+
+2.C# Syntax
+
+	switch(day)
+	{
+    	case 1: Console.WriteLine("monday");
+    	break;
+    	case 2: Console.WriteLine("tuesday");
+    	break;
+	}
+
+3.Moment of Insight
+
+switch makes code cleaner for fixed options. Checking weekdays is much simpler than many if statements.
+
+4.Common Mistakes
+
+Forgetting break; missing semicolon after break.
+
+5.Reference
+
+Class notes
